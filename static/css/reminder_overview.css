@@ -1,0 +1,108 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  font-family: 'Quicksand', sans-serif;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 500;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-image: 
+    url('../img/reminder_overview/Stars.png'),
+    url('../img/reminder_overview/clouds.png'),
+    url('../img/reminder_overview/background.png');  
+  background-size: 100% 50%, 100% 50%, cover;
+  background-repeat: no-repeat, no-repeat, no-repeat;
+  background-position: top, top, center;
+}
+
+.container {
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  margin: 0 auto;
+  margin-top: 30px;
+  gap: 30px;
+}
+
+.reminder-card {
+  position: relative;
+  background: #d9d9d91f;
+  backdrop-filter: blur(20px);
+  border-radius: 16px;
+  padding: 15px 20px;
+}
+
+.reminder-card .time {
+  font-weight: 500;
+  font-size: 24px;
+  margin-bottom: 5px;
+}
+.reminder-card .label {
+  font-size: 22px;
+  line-height: 1.4;
+  color: #e0e0e0;
+}
+.reminder-card .repeat {
+  font-size: 18px;
+  color: #aaa;
+  margin-bottom: 10px;
+}
+.edit {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+}
+.button {
+  display: inline-block;
+  background-color: #de635c;
+  color: #fff;
+  border-radius: 30px;
+  margin-top: 50px;
+  padding: 14px 80px;
+  font-size: 24px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+}
+.button:hover {
+  background-color: #ec887d;
+}
+.nav-bar {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 0;
+  padding-right: 60px;
+  border-top: 3px solid rgba(255,255,255,0.1);
+}
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-width: 80px;
+  cursor: pointer;
+}
+.nav-logo {
+  width: 90px;
+  height: 90px;
+}
+
+  
+
+
+
+

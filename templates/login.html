@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="../static/css/login.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Sleep Planer</title>
+</head>
+<body>
+  <div class="login-container">
+    <div class="logo-circle">
+      <img src="../static/img/login/Logo.svg" alt="Logo">
+    </div>
+
+    <h1>Sign in to your<br>account</h1>
+
+    <form action="reminder.html">
+      <input type="email" placeholder="Enter your email" required>
+  
+      <div class="password-wrapper">
+        <input type="checkbox" id="togglePassword" hidden>
+        <label for="togglePassword" class="eye">
+          <img src="../static/img/login/eye-off.png" alt="Auge zu" class="eye-closed">
+          <img src="../static/img/login/eye.png" alt="Auge auf" class="eye-open">
+        </label>
+  
+        <input type="password" id="passwordHidden" placeholder="Enter your password" required>
+        <input type="text" id="passwordVisible" placeholder="Enter your password">
+      </div>
+
+      <button type="submit">Sign in</button>
+    </form>
+
+    <p class="no-acc-yet">
+      No account yet?
+      <a href="registration.html" class="register">Register</a>
+    </p>
+  </div>
+</body>
+</html>
+

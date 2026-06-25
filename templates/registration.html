@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="../static/css/registration.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Sleep Planer</title>
+</head>
+<body>
+  <div class="register-container">
+    <div class="logo-circle">
+      <img src="../static/img/registration/Logo.svg" alt="Logo">
+    </div>
+
+    <h1>Create a new<br>account</h1>
+
+    <input type="text" placeholder="Name" required>
+    <input type="email" placeholder="Email" required>
+
+    <form action="reminder.html">
+      <div class="password-wrapper">
+        <input type="checkbox" id="togglePassword" hidden>
+        <label for="togglePassword" class="eye">
+          <img src="../static/img/registration/eye-off.png" alt="Auge zu" class="eye-closed">
+          <img src="../static/img/registration/eye.png" alt="Auge auf" class="eye-open">
+        </label>
+  
+        <input type="password" id="passwordHidden" placeholder="Password" required>
+        <input type="text" id="passwordVisible" placeholder="Password">
+      </div>
+  
+      <div class="password-wrapper">
+        <input type="checkbox" id="toggleRepeat" hidden>
+        <label for="toggleRepeat" class="eye">
+          <img src="../static/img/registration/eye-off.png" alt="Auge zu" class="eye-closed">
+          <img src="../static/img/registration/eye.png" alt="Auge auf" class="eye-open">
+        </label>
+  
+        <input type="password" id="repeatHidden" placeholder="Repeat password" required>
+        <input type="text" id="repeatVisible" placeholder="Repeat password">
+      </div>
+  
+      <button>Register</button>
+    </form>
+
+    <p class="have-acc">
+      Already have an account?
+      <a href="login.html" class="login">Sign in</a>
+    </p>
+  </div>
+</body>
+</html>

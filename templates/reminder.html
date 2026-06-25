@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Smart Sleep Planer</title>
+   <!-- Use the same static path style you've used in other pages -->
+   <link rel="stylesheet" href="../static/css/reminder.css">
+</head>
+<body>
+   <div class="container">
+      <div class="reminder">
+         <!-- summary/info box — will be updated by JS -->
+         <p id="reminderInfo" class="reminder__info">No reminders</p>
+
+         <!-- title (kept from your original markup) -->
+         <!-- <div class="reminder__title-box">
+            <h1 class="reminder__title">Pick your time <br> to wake up!</h1>
+         </div> -->
+
+         <!-- Insert notifications list (added) -->
+         <div class="notifications">
+            <h2 class="notifications__header">Saved reminders</h2>
+            <ul id="notificationsList" class="notifications__list">
+               <!-- Filled dynamically by static/js/reminder.js -->
+            </ul>
+         </div>
+
+         <!-- main action (keeps original look) -->
+         <a class="reminder__button button" href="/timeSetter">SET REMINDER</a>
+
+         <!-- Divider -->
+         <div class="divider"></div>
+
+         <!-- Footer menu (kept from original) -->
+         <div class="menu">
+            <a href="/reminder">
+               <img class="menu__logo" src="../static/img/reminder/clock-white.png">
+               <h2 class="menu__name">Reminder</h2>
+            </a>
+         </div>
+      </div>
+   </div>
+
+   <!-- reminder script -->
+   <script src="../static/js/reminder.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <link rel="stylesheet" href="../static/css/repeat.css">
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Smart Sleep Planer</title>
+</head>
+<body>
+   <div class="container">
+      <div class="repeat">
+         <div class="repeat__header">
+            <div class="repeat__block">
+               <h1 class="block__title">Repeat</h1>
+               <form action="timeSetter.html" method="get" enctype="multipart/form-data" class="block__form">
+                  <div class="block__item">
+                     <label class="block__label" for="monday">Monday</label>
+                     <input class="block__checkbox" type="checkbox" id="monday" name="monday" value="monday">
+                  </div>
+                  <div class="block__item">
+                     <label class="block__label" for="tuesday">Tuesday</label>
+                     <input class="block__checkbox" type="checkbox" id="tuesday" name="tuesday" value="tuesday">
+                  </div>
+                  <div class="block__item">
+                     <label class="block__label" for="wednesday">Wednesday</label>
+                     <input class="block__checkbox" type="checkbox" id="wednesday" name="wednesday" value="wednesday">
+                  </div>
+                  <div class="block__item">
+                     <label class="block__label" for="thursday">Thursday</label>
+                     <input class="block__checkbox" type="checkbox" id="thursday" name="thursday" value="thursday">
+                  </div>
+                  <div class="block__item">
+                     <label class="block__label" for="friday">Friday</label>
+                     <input class="block__checkbox" type="checkbox" id="friday" name="friday" value="friday">
+                  </div>
+                  <div class="block__item">
+                     <label class="block__label" for="saturday">Saturday</label>
+                     <input class="block__checkbox" type="checkbox" id="saturday" name="saturday" value="saturday">
+                  </div>
+                  <div class="block__item">
+                     <label class="block__label" for="sunday">Sunday</label>
+                     <input class="block__checkbox" type="checkbox" id="sunday" name="sunday" value="sunday">
+                  </div>
+                  <div class="block__buttons">
+                     <button class="block__button-cancel" type="reset" onclick="window.location.href='timeSetter.html'">Cancel</button>
+                     <button class="block__button-ok" type="submit">Ok</button>
+                  </div>
+               </form>
+            </div>
+         </div>
+         
+         <div class="divider"></div>
+
+         <div class="menu">
+            <a href="/reminder">
+               <img class="menu__logo" src="../static/img/reminder/clock-white.png">
+               <h2 class="menu__name">Reminder</h2>
+            </a>
+         </div>
+      </div>
+   </div>
+</body>
+</html>

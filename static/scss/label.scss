@@ -1,0 +1,129 @@
+// Imports 
+@import "_nullstyle";
+
+// Fonts
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+
+// Main styles
+
+body {
+   font-family: "Quicksand", sans-serif;
+   font-size: 20px;
+   font-weight: 500;
+   color: #fff;
+   background: url(../img/reminder/Stars.png) 0 0 repeat, url(../img/reminder/Clouds.png) 0 0/cover no-repeat, linear-gradient(to bottom, #021228, #061C3C);
+}
+
+.container {
+  max-width: 768px;
+  margin: 0 auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.divider {
+   border: 1px solid #FFFFFF4D;
+   margin: 0 0 35px 0;
+}
+
+.menu {
+   display: flex;
+   justify-content: space-around;
+   padding: 0 20px;
+   margin: 0 0 50px 0;
+
+   &__logo {
+      max-width: 50px;
+      max-height: 50px;
+      margin: 0 0 10px 0;
+   }
+
+   &__name {
+      color: #ffffff;
+      font-size: 16px;
+      font-weight: 500;
+   }
+
+   &__name-inactive {
+      color: #ffffff80
+   }
+}
+
+.options {
+   padding: 150px 0 0 0;
+   min-height: 85vh;
+   &__header {
+      padding: 0 20px;
+      min-height: 100%;
+   }
+
+   &__block {
+      background: #d9d9d91f;
+      border-radius: 25px;
+      padding: 20px;
+   }
+
+   &__list {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+   }
+
+   &__item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #fff;
+      padding: 0 0 8px 0;
+   }
+
+   &__item-add {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+   }
+
+   &__add-input {
+      flex: 1;
+      border: none;
+      background: none;
+      font-size: 20px;
+      color: #fff;
+      font-weight: 500;
+   }
+}
+
+.block {
+   &__title {
+      text-align: left;
+      margin-bottom: 25px;
+      font-size: 24px;
+      font-weight: 600;
+   }
+
+   &__buttons {
+         display: flex;
+         justify-content: space-around;
+         align-items: center;
+         margin: 20px 0 0 0;
+         button {
+            display: inlinke-block;
+         }
+		}
+
+      &__button-ok ,
+		&__button-cancel {
+         color: #DE635C;
+         background: none;
+         font-weight: 500;
+         font-size: 19px;
+      }
+}
+
+.radio {
+  width: 28px;
+  height: 28px;
+  accent-color: #DE635C;
+  cursor: pointer;
+  margin: 0 0 5px 0;
+}

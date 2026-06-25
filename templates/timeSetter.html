@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <link rel="stylesheet" href="../static/css/timeSetter.css">
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Smart Sleep Planer</title>
+</head>
+<body>
+   <div class="container">
+      <div class="timeset">
+
+         <!-- Time input + calculate + save -->
+         <div class="timeset__header">
+            <div class="timeset__time-box">
+               <div class="timeset__title">I wanna wake up at:</div>
+               <form class="timeset__form" action="#">
+                  <!-- Input for wake time -->
+                  <input class="timeset__time" type="time" id="wakeTime" value="00:00">
+
+                  <!-- Results of calculation -->
+                  <ul class="timeset__list" id="results"></ul>
+
+                  <!-- Calculate button -->
+                  <button class="timeset__calculate" id="calculate">WHEN TO SLEEP?</button>
+               </form>
+            </div>
+
+            <!-- Settings (repeat, label) -->
+            <div class="timeset__settings">
+               <a href="/repeat">
+                  <div class="settings__item">
+                     <p class="settings__name">Repeat</p>
+                     <p class="settings__times">Once</p>
+                  </div>
+               </a>
+               <a href="/label">
+                  <div class="settings__item">
+                     <p class="settings__name">Label</p>
+                     <p class="settings__times">Enter label</p>
+                  </div>
+               </a>
+            </div>
+         </div>
+
+         <button class="timeset__button button" id="saveBtn">SAVE</button>
+
+         <div class="divider"></div>
+
+         <div class="menu">
+            <a href="/reminder">
+               <img class="menu__logo" src="../static/img/reminder/clock-white.png">
+               <h2 class="menu__name">Reminder</h2>
+            </a>
+         </div>
+
+      </div>
+   </div>
+
+   <!-- JS -->
+   <script src="../static/js/timeSetter.js"></script>
+</body>
+</html>

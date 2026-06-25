@@ -1,0 +1,177 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  font-family: "Quicksand", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  background-image: 
+    url('../img/registration/Stars.png'),
+    url('../img/registration/clouds.png'),
+    url('../img/registration/background.png');  
+  background-size: 100% 50%, 100% 50%, cover;
+  background-repeat: no-repeat, no-repeat, no-repeat;
+  background-position: top, top, center;
+
+}
+.register-container {
+  width: 100%;
+  max-width: 360px;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 32px 24px;
+  border-radius: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  backdrop-filter: blur(8px);
+}
+.logo-circle {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.logo-circle img {
+  width: 80px;
+  height: 80px;
+}
+
+h1 {
+  color: #fff;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+input[type="email"],
+input[type="password"],
+input[type="text"] {
+  width: 100%;
+  padding: 14px 20px;
+  margin: 12px 0;
+  font-size: 16px;
+  border-radius: 30px;
+  border: #de635c 2px solid;
+  background: none;
+  color: #de635c;
+  text-align: center;
+}
+
+.password-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.password-wrapper input[type="password"],
+.password-wrapper input[type="text"] {
+    width: 100%;
+    padding: 14px 20px;
+    margin: 12px 0;
+    font-size: 16px;
+    border-radius: 30px;
+    border: #de635c 2px solid;
+    background: none;
+    color: #de635c;
+}
+
+.eye {
+  position: absolute;
+  top: 50%;
+  right: 20px;
+  transform: translateY(-50%);
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+}
+.eye img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.eye-open {
+  display: none;
+}
+/*--1.Password--*/
+#passwordVisible {
+  display: none;
+}
+
+#togglePassword:checked ~ #passwordHidden {
+  display: none;
+}
+
+#togglePassword:checked ~ #passwordVisible {
+  display: block;
+}
+#togglePassword:checked ~ .eye .eye-closed {
+  display: none;
+}
+#togglePassword:checked ~ .eye .eye-open {
+  display: block;
+}
+/*--Repeat Password--*/
+#repeatVisible {
+  display: none;
+}
+#toggleRepeat:checked ~ #repeatHidden {
+  display: none;
+}
+#toggleRepeat:checked ~ #repeatVisible {
+  display: block;
+}
+#toggleRepeat:checked ~ .eye .eye-closed {
+  display: none;
+}
+#toggleRepeat:checked ~ .eye .eye-open {
+  display: block;
+}
+
+
+button {
+  width: 100%;
+  padding: 14px;
+  background-color:#de635c;
+  border: none;
+  border-radius: 30px;
+  font-size: 20px;
+  font-weight: 700;
+  color: white;
+  margin-top: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ec887d ;
+}
+
+.have-acc {
+  color: #fff;
+  margin-top: 16px;
+  font-size: 15px;
+  text-align: center;
+}
+.login {
+  color: #de635c;
+  margin-top: 16px;
+  font-size: 15px;
+  text-align: center;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.login:hover {
+  text-decoration: underline;
+  color: #ec887d;
+}

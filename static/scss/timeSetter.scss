@@ -1,0 +1,166 @@
+// Imports 
+@import "_nullstyle";
+
+// Fonts
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+
+// Main styles
+body {
+   font-family: 'Quicksand', sans-serif;
+   font-size: 24px;
+   color: #ffffff;
+   font-weight: 500;
+   background: url(../img/reminder/Stars.png) 0 0 repeat, url(../img/reminder/Clouds.png) 0 0/cover no-repeat, linear-gradient(to bottom, #021228, #061C3C);
+}
+
+a {
+   color: #ffffff;
+}
+
+.container {
+   text-align: center;
+   max-width: 768px;
+   max-height: 800px;
+   padding: 0 20px;
+   margin: 0 auto;
+}
+
+.button {
+   display: inline-block;
+   text-decoration: none;
+   text-transform: uppercase;
+   color: #ffffff;
+   background-color: #DE635C;
+   font-weight: 700;
+   font-size: 24px;
+   padding: 14px 80px;
+   border-radius: 30px;
+   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.button:active {
+   background: #de625c17;
+}
+
+// TimeSetter styles
+
+.divider {
+   border: 1px solid rgba(255, 255, 255, 0.3019607843);
+   margin: 0 0 25px 0;
+}
+
+.menu {
+   display: flex;
+   justify-content: space-around;
+   padding: 0 20px;
+   margin: 0 0 50px 0;
+
+   &__logo {
+      max-width: 50px;
+      max-height: 50px;
+      margin: 0 0 10px 0;
+   }
+
+   &__name {
+      font-size: 16px;
+      font-weight: 500;
+   }
+
+   &__name-inactive {
+      color: rgba(255, 255, 255, 0.5019607843);
+   }
+}
+
+.timeset {
+   padding: 50px 0 0 0;
+   text-align: center;
+      &__title {
+         font-size: 28px;
+         margin: 0 0 20px 0;
+      }
+
+		&__time {
+         text-align: center;
+         min-width: 100%;
+         height: 70px;
+         border: 1px solid #ffffff;
+         background: none;
+         color: #ffffff;
+         border-radius: 25px;
+         font-weight: 400;
+         font-size: 48px;
+         letter-spacing: 12px;
+		}
+
+      &__list {
+         display: flex;
+         justify-content: space-around;
+         align-items: center;
+         min-height: 150px;
+         li {
+            padding: 15px;
+            border: 1px dashed #ffffff;
+            border-radius: 15px;
+         }
+         li:active {
+            border: 1px solid #ffffff;
+            background: #d9d9d91f;
+         }
+      }
+
+      &__calculate {
+         color: #ffffff;
+         background: #d9d9d91f;
+         border-radius: 25px;
+         min-width: 100%;
+         min-height: 50px;
+         font-weight: 500;
+         font-size: 20px;
+      }
+
+      &__calculate:active {
+         background: #d9d9d93f;
+      }
+
+		&__settings {
+         display: flex;
+         flex-direction: column;
+         align-items: center;
+         gap: 20px;
+         min-height: 325px;
+         margin: 20px 0 0 0;
+		}
+
+      &__button {
+         color: #DE635C;
+         background: none;
+         border: 1px solid #DE635C;
+         margin: 0 0 25px 0;
+      }
+}
+.settings {
+		&__item {
+         display: flex;
+         justify-content: space-between;
+         width: 390px;
+         border-radius: 25px;
+         font-weight: 400;
+         font-size: 24px;
+         padding: 25px 20px;
+         background: #d9d9d91f;
+		}
+
+      &__item:active {
+         background: #d9d9d93f;
+      }
+
+		&__name {
+         font-weight: 500;
+         font-size: 24px;
+		}
+
+		&__times {
+         font-weight: 500;
+         font-size: 20px;
+		}
+}

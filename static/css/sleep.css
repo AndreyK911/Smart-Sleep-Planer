@@ -1,0 +1,148 @@
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Quicksand', sans-serif;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 500;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-image: 
+    url('../img/sleep/Stars.png'),
+    url('../img/sleep/clouds.png'),
+    url('../img/sleep/background.png');
+  background-size: 100% 50%, 100% 50%, cover;
+  background-repeat: no-repeat, no-repeat, no-repeat;
+  background-position: top, top, center;
+}
+
+.main-container {
+  width: 100%;
+  max-width: 768px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 50px;
+}
+
+.reminder-info {
+  margin-top: 20px;
+  text-decoration: underline;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 18px;
+  font-weight: 300;
+}
+
+.bell {
+  width: 20px;
+  height: 20px;
+}
+
+.clock-and-arrow {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 50px;
+  padding-left: 45px;
+  gap: 60px;
+}
+
+.clock {
+  width: 160px;
+  height: 160px;
+}
+
+.next-arrow {
+  width: 40px;
+  height: 40px;
+}
+
+.dots {
+    width: 30px;
+    height: 10px;
+    margin-top: -60px;
+}
+
+.screen-text {
+    padding: 5px;
+    text-align: center;
+    line-height: 1.2;
+    margin-top: -40px;
+}
+.current-time {
+  font-size: 18px;
+  font-weight: 300;
+  margin-top: 8px;
+}
+
+.label {
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.reminder-time {
+  font-size: 40px;
+  font-weight: 600;
+  margin-top: -20px;
+
+}
+
+.graph-container {
+  width: 100%;
+  
+}
+
+.graph {
+  width: 100%;
+  border-radius: 12px;
+}
+
+button {
+  background: none;
+  color: #de635c;
+  border: solid 2px #de635c;
+  border-radius: 30px;
+  padding: 14px 90px;
+  font-size: 24px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #ec887d;
+}
+
+.nav-bar {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 0;
+  padding-right: 60px;
+  border-top: 3px solid rgba(255,255,255,0.1);
+}
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-width: 80px;
+  cursor: pointer;
+}
+.nav-logo {
+  width: 90px;
+  height: 90px;
+  
+}

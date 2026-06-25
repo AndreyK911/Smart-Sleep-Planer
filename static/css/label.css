@@ -1,0 +1,214 @@
+@import url("https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+
+*, *:before, *:after {
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+:focus, :active {
+  outline: none;
+}
+
+a:focus, a:active {
+  outline: none;
+}
+
+nav, footer, header, aside {
+  display: block;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  font-size: 100%;
+  line-height: 1;
+  font-size: 14px;
+  -ms-text-size-adjust: 100%;
+  -moz-text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+input, button, textarea {
+  font-family: inherit;
+}
+
+input::-ms-clear {
+  display: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+button::-moz-focus-inner {
+  padding: 0;
+  border: 0;
+}
+
+a {
+  color: #000;
+  text-decoration: none;
+}
+
+a, a:visited {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+ul li {
+  list-style: none;
+}
+
+img {
+  vertical-align: top;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-size: inherit;
+  font-weight: 400;
+}
+
+body {
+  font-family: "Quicksand", sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  color: #fff;
+  background: url(../img/reminder/Stars.png) 0 0 repeat, url(../img/reminder/Clouds.png) 0 0/cover no-repeat, -webkit-gradient(linear, left top, left bottom, from(#021228), to(#061C3C));
+  background: url(../img/reminder/Stars.png) 0 0 repeat, url(../img/reminder/Clouds.png) 0 0/cover no-repeat, linear-gradient(to bottom, #021228, #061C3C);
+}
+
+.container {
+  max-width: 768px;
+  margin: 0 auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.divider {
+  border: 1px solid rgba(255, 255, 255, 0.3019607843);
+  margin: 0 0 35px 0;
+}
+
+.menu {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-pack: distribute;
+      justify-content: space-around;
+  padding: 0 20px;
+  margin: 0 0 50px 0;
+}
+.menu__logo {
+  max-width: 50px;
+  max-height: 50px;
+  margin: 0 0 10px 0;
+}
+.menu__name {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+}
+.menu__name-inactive {
+  color: rgba(255, 255, 255, 0.5019607843);
+}
+
+.options {
+  padding: 150px 0 0 0;
+  min-height: 85vh;
+}
+.options__header {
+  padding: 0 20px;
+  min-height: 100%;
+}
+.options__block {
+  background: rgba(217, 217, 217, 0.1215686275);
+  border-radius: 25px;
+  padding: 20px;
+}
+.options__list {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 15px;
+}
+.options__item {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  border-bottom: 1px solid #fff;
+  padding: 0 0 8px 0;
+}
+.options__item-add {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+.options__add-input {
+  -webkit-box-flex: 1;
+      -ms-flex: 1;
+          flex: 1;
+  border: none;
+  background: none;
+  font-size: 20px;
+  color: #fff;
+  font-weight: 500;
+}
+
+.block__title {
+  text-align: left;
+  margin-bottom: 25px;
+  font-size: 24px;
+  font-weight: 600;
+}
+.block__buttons {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-pack: distribute;
+      justify-content: space-around;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  margin: 20px 0 0 0;
+}
+.block__buttons button {
+  display: inlinke-block;
+}
+.block__button-ok, .block__button-cancel {
+  color: #DE635C;
+  background: none;
+  font-weight: 500;
+  font-size: 19px;
+}
+
+.radio {
+  width: 28px;
+  height: 28px;
+  accent-color: #DE635C;
+  cursor: pointer;
+  margin: 0 0 5px 0;
+}

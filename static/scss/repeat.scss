@@ -1,0 +1,142 @@
+// Imports 
+@import "_nullstyle";
+
+// Fonts
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+
+// Main styles
+body {
+   font-family: 'Quicksand', sans-serif;
+   font-size: 24px;
+   color: #ffffff;
+   font-weight: 500;
+   background: url(../img/reminder/Stars.png) 0 0 repeat, url(../img/reminder/Clouds.png) 0 0/cover no-repeat, linear-gradient(to bottom, #021228, #061C3C);
+}
+
+a {
+   color: #ffffff;
+}
+
+.container {
+   text-align: center;
+   max-width: 768px;
+   max-height: 800px;
+   padding: 0 20px;
+   margin: 0 auto;
+}
+
+.divider {
+   border: 1px solid #FFFFFF4D;
+   margin: 0 0 35px 0;
+}
+
+.menu {
+   display: flex;
+   justify-content: space-around;
+   padding: 0 20px;
+   margin: 0 0 50px 0;
+
+   &__logo {
+      max-width: 50px;
+      max-height: 50px;
+      margin: 0 0 10px 0;
+   }
+
+   &__name {
+      font-size: 16px;
+      font-weight: 500;
+   }
+
+   &__name-inactive {
+      color: #ffffff80
+   }
+}
+
+// TimeSetter styles
+
+.repeat {
+   text-align: center;
+      &__header {
+         padding: 150px 20px 0;
+         min-height: 85vh;
+      }
+
+		&__block {
+         width: 100%;
+         border-radius: 25px;
+         padding: 15px 20px;
+         background: #d9d9d91f;
+		}
+}
+.block {
+
+		&__title {
+         text-align: center;
+         margin: 0 0 25px 0;
+         font-weight: 500;
+		}
+
+		&__form {
+         display: flex;
+         flex-direction: column;
+         gap: 15px;
+		}
+
+		&__item {
+         display: flex;
+         justify-content: space-between;
+         border-bottom: 1px solid #FFFFFF;
+		}
+
+		&__label {
+         font-size: 20px;
+         font-weight: 400;
+         line-height: 1.2;
+      }
+
+      &__checkbox {
+         width: 28px;
+         height: 28px;
+         accent-color: #DE635C;
+         margin: 0 0 5px 0;
+      }
+
+		&__buttons {
+         display: flex;
+         justify-content: space-around;
+         align-items: center;
+         margin: 10px 0 0 0;
+         button {
+            display: inlinke-block;
+         }
+		}
+
+      &__button-ok,
+		&__button-cancel {
+         color: #DE635C;
+         background: none;
+         font-weight: 500;
+         font-size: 19px;
+      }
+}
+
+.settings {
+		&__item {
+         width: 390px;
+         border-radius: 25px;
+         font-weight: 400;
+         font-size: 24px;
+         padding: 25px 20px;
+         background: #d9d9d91f;
+		}
+
+		&__name {
+         font-weight: 500;
+         font-size: 24px;
+		}
+
+		&__times {
+         font-weight: 500;
+         font-size: 20px;
+		}
+}

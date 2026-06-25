@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <link rel="stylesheet" href="../static/css/label.css">
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Smart Sleep Planer</title>
+</head>
+<body>
+   <div class="container">
+      <div class="options">
+         <div class="options__header">
+            <form action="timeSetter.html">
+               <div class="options__block">
+                  <h1 class="block__title">Label</h1>
+                  <ul class="options__list">
+                     <li class="options__item">
+                        <label>No more coffee</label>
+                        <input class="radio" type="radio" id="radio" name="radio">
+                     </li>
+                     <li class="options__item">
+                        <label>No more screen time</label>
+                        <input class="radio" type="radio" id="radio" name="radio">
+                     </li>
+                     <li class="options__item">
+                        <label>Meditate</label>
+                        <input class="radio" type="radio" id="radio" name="radio">
+                     </li>
+                     <li class="options__item">
+                        <label>Switch off lights</label>
+                        <input class="radio" type="radio" id="radio" name="radio">
+                     </li>
+                     <li class="options__item">
+                        <label>Go to sleep</label>
+                        <input class="radio" type="radio" id="radio" name="radio">
+                     </li>
+                     <li class="options__item">
+                        <label>Wake up</label>
+                        <input class="radio" type="radio" id="radio" name="radio">
+                     </li>
+                     <li class="options__item options__item-add">
+                        <input type="text" placeholder="Add..." class="options__add-input">
+                        <input class="radio" type="radio" id="radio" name="radio">
+                     </li>
+                  </ul>
+                  <div class="block__buttons">
+                     <button class="block__button-cancel" type="reset" onclick="window.location.href='timeSetter.html'">Cancel</button>
+                     <button class="block__button-ok" type="submit">Ok</button>
+                  </div>
+               </div>
+            </form>
+         </div>
+      </div>
+      
+      <div class="divider"></div>
+
+         <div class="menu">
+            <a href="/reminder">
+               <img class="menu__logo" src="../static/img/reminder/clock-white.png">
+               <h2 class="menu__name">Reminder</h2>
+            </a>
+         </div>
+   </div>
+</body>
+</html>
